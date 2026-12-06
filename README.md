@@ -1,5 +1,7 @@
 # News Headline Sentiment Analysis
 
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/Sentiment-analysis-using-LSTM)](https://www.versyka.com/model-retirements#badge)
+
 An end-to-end NLP system for **three-class sentiment classification** of news headlines.
 Fine-tunes DistilBERT on 204 K HuffPost articles and compares it against a custom
 BiLSTM + Self-Attention baseline, achieving **80.4% test accuracy** and **0.919 ROC-AUC**.
